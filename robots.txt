@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jrcarrero83-jc.github.io/techspecpro/sitemap.xml
